@@ -9,12 +9,17 @@ A combined platform when properly integrated, should allow the user to take adva
 
 The entire design is open source all the way from CAD tools through SW.
 
+# Naming
+As with most names, this story is reverse engineered!
+Rather than fighting about whether an FPGA makes sense in a particular application or an FPGA, we decided to have an Armistice :)
+
+
 # Goals
-- ARM (STM32?) for general purpose compute
-- iCE40UP5K or similar open source toolchain FPGA
+- ARM (STM32?) for general-purpose compute
+- iCE40UP5K or similar open-source toolchain FPGA
 - Low power
 - Low cost
-- Easy programming (drag/drop for FPGA bitfiles, Arduino for STM32)
+- Easy programming (drag/drop for FPGA bit files, Arduino for STM32)
   - Clearly defined libraries/interfaces (ARM/FPGA side) to communicate between compute engines
   - Able to use vendor libraries (think CMSIS)
 
@@ -30,7 +35,7 @@ The entire design is open source all the way from CAD tools through SW.
   - qSPI
   - Parallel
   - High speed serial?
-- Interface to outside world
+- Interface to the outside world
   - How many IO from processor vs. FPGA direct IO's?
 - Which STM32 to use?
   - We want plenty of memory and RAM
@@ -42,6 +47,7 @@ The entire design is open source all the way from CAD tools through SW.
   - Plenty of peripherals
 - Ease of use
   - How can we plug into the most common programming models such as Arduino, icestudio etc?
+- Shape
   - Can this be made into a feather form factor so we reuse the same footprint & feather ecosystem?
 - Flexible
   - What does this mean?
