@@ -45,6 +45,9 @@ Rather than fighting about whether an FPGA makes sense in a particular applicati
   - Low power (L series?)
   - USB connectivity
   - Plenty of peripherals
+- What should run on the STM32 by default?
+  - Micropython
+  - FreeRTOS
 - Ease of use
   - How can we plug into the most common programming models such as Arduino, icestudio etc?
 - Shape
